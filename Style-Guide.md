@@ -157,8 +157,7 @@ outer:
 ### 8. Differences from Google
 This is a list of conflicts between this guide and the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html).
 
-- This guide suggests using tabs for indentation; Google suggests spaces.
-	- 
+- This guide suggests using tabs for indentation; Google suggests spaces. 
 - Regarding braces, this guide differs from Google only for classes.
 	- Google goes into a bit more detail.
 - This guide suggests single-tab indentation; Google suggests 2-space.
