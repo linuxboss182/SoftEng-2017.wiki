@@ -30,7 +30,7 @@
 	- Never exceed a line length of __100__ columns.
 
 ### 3. Braces
-Use K&R style.
+Use K&R style. (_This is up for debate._)
 This style dictates the following:
 - For class and method declarations, place both braces on their own line
 - For empty classes or methods, `{}` may appear on the same line as the rest of the declaration.
