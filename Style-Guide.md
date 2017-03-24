@@ -32,7 +32,7 @@
 - Standard tab width is **4** spaces.
 - With tab width 4:
 	- Try to keep line length under __80__ columns.
-	- Maximum line length should be __90__ columns.
+	- Try harder to not exceed __90__ columns.
 	- Never exceed a line length of __100__ columns.
 
 ### 3. Braces
@@ -163,4 +163,4 @@ This is a list of conflicts between this guide and the [Google Java Style Guide]
 - This guide suggests single-tab indentation; Google suggests 2-space.
 - Google goes into more details about naming, but does not conflict with this Guide.
 	- Try to follow Google's guidelines for naming.
-
+- Google strictly limits line length to 100 columns. This guide suggests 80, and also strictly limits to 100.
