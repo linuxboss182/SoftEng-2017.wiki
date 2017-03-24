@@ -150,6 +150,7 @@ outer:
 - No non-`static` fields should be `public`.
 - _Always_ use `this` when possible.
 - Always qualify static member access with the class name, not an instance.
+- Always use getters and setters.
 
 ### 7. Miscellaneous
 - Never use editor-specific markings in a source file.
