@@ -37,7 +37,7 @@
 ```java
 public className
 {
-	type methodName(args) {
+	public type methodName(args) {
 		body;
 	}
 }
