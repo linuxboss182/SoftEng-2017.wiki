@@ -34,6 +34,13 @@
 	- Try to keep line length under __80__ columns.
 	- Try harder to not exceed __90__ columns.
 	- Never exceed a line length of __100__ columns.
+- Here are some approximations for other tab widths:
+	- With tab width 2:
+		- Try to keep line length under 75 or so columns.
+		- Never exceed 90 columns. (This works up to 5 indentation levels.)
+	- With tab width 8:
+		- At three indentation levels, try not to exceed 100 columns.
+		- At three indentation levels, never exceed 112. (+4/indent level)
 
 ### 3. Braces
 - For class declarations, place both braces on their own line
