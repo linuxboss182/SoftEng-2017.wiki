@@ -1,0 +1,143 @@
+# FFSM Style Guide, draft 2
+-----
+
+### Table of Contents:
+1. Naming Conventions
+2. Indentation and Columns
+3. Braces
+4. Control Flow Statements
+5. Spaces
+6. Java
+7. Miscellaneous
+
+### 1. Naming Conventions
+- All names should be descriptive, and concise.
+	- Given the choice, choose descriptive over short, but consider refactoring.
+- Name classes in PascalCase
+- Name top-level class members in camelCase.
+- Constants should be in LOUD_SNAKE_CASE
+- Local variables should be in camelCase.
+- Labels, if used, should be in snake_case, and should be probably be named "outer".
+	- Nothing else should be named "outer".
+
+### 2. Indentation and Columns
+- Indent with __tabs__.
+- Align with __spaces__.
+- Standard tab width is **4** spaces.
+- With tab width 4:
+	- Try to keep line length under __80__ columns.
+	- Maximum line length should be __90__ columns.
+	- Never exceed a line length of __100__ columns.
+
+### 3. Braces
+Use K&R style.
+This style dictates the following:
+- For class and method declarations, place both braces on their own line
+- For empty classes or methods, `{}` may appear on the same line as the rest of the declaration.
+
+```java
+public method(args)
+{
+	body;
+}
+```
+
+- For control flow statements, always use braces, which should share lines with the statement.
+
+```java
+if (condition) {
+	body;
+} else (condition) {
+	body;
+}
+```
+
+- If using additional scoping braces, put them on their own lines.
+	- Use these "anonymous scopes" sparingly, and only after careful consideration.
+	- These aren't necessarily bad; but don't use them where a function would be better
+	  (i.e. the same "anonymous scope" should not be used more than once).
+
+
+### 4. Control Flow Statements
+- Always use braces with control statements.  
+	- The only exception is an `if` statement with its entire body on the same line.
+	- Do not mix control flow statements with and without braces.
+	- When possible, use a `switch/case` block without `break`s.
+- Never user logical operator short-circuiting as a standalone conditional.
+- Indent the `case`s of a `switch/case` block.
+
+
+```java
+while (condition) {
+GOOD:
+	     if (condition) continue;
+	else if (condition) return;
+GOOD:
+	if (condition) {
+		continue;
+	} else {
+		body;
+	}
+GOOD:
+	switch (variable) {
+		case 1: continue;
+		case 2: break;
+		case 3: return value;
+	}
+BAD:
+	if (condition) continue;
+	else {
+		body;
+	}
+BAD:
+	condition && statement;
+}
+```
+
+- Do not use the assignment operator (`=`) in the condition of an `if` statement or
+the condition or increment of a `for` statement. Only use the assignment operator
+in the condition of a `while` or `do-while` statement after careful consideration
+(e.g. consider using the other statement).
+- If you use the assignment operator in a loop condition, place it in an additional
+pair of parentheses, and leave a comment that it is intentional.
+
+- Try to avoid having loops with many exit points.
+
+- Use of labels:
+	- Only use labels to break out of nested loops.
+	- Name such labels "outer". If you need more than one, ask someone else if you should refactor.
+	- Before using a label, consider if there is a better option.
+	- Indent labels one level LOWER than the labelled statement.
+	- Labels should be called "outer"
+```java
+outer:
+	while (condition) {
+		while (condition) {
+			body;
+			break outer;
+		}
+	}
+```
+
+### 5. Spaces
+
+- Put a single space on either side of a binary operator (even the assignment after `for`).
+- Put a single space on either side of each symbol of the ternary conditional operator (`?:`).
+- Put a single space to the right of the unary not operator (`!`).
+- Put a single space before the opening brace of an array initializer.
+- For all other space placement, use IntelliJ's default settings.
+
+
+### 6. Java
+- In a class declaration, place `extends` and `implements` each on a new line, indented twice.
+- In a method declaration, put `throws` on a new line, indented twice.
+- Do not use `null` to represent an optional value. Use [`Optional<T>`](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html) instead.
+	- See [this article](http://www.oracle.com/technetwork/articles/java/java8-optional-2175753.html) for reasons and how to use `Optional` (use `Optional.flatMap()`).
+- Always use `Override` when it applies. This avoids otherwise uncaught mistakes.
+
+
+### 7. Miscellaneous
+- Never use editor-specific markings in a source file.
+- Use  _every_ class and public method.
+
+
