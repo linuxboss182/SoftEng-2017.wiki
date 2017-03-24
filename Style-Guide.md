@@ -9,6 +9,12 @@
 5. Spaces
 6. Java
 7. Miscellaneous
+8. Differences from Google
+
+#### Core Principle
+- This guide only aims to fix commonly-disputed cases and cases that eliminate simple errors.
+- Where this guide does not speak, use IntelliJ defaults.
+- Where neither this guide nor IntelliJ defaults apply, use Google's coding guide.
 
 ### 1. Naming Conventions
 - All names should be descriptive, and concise.
@@ -135,7 +141,8 @@ outer:
 - Always use `@override` when it applies. This avoids otherwise uncaught mistakes.
 - If using multiple annotations, put one on each line.
 - No non-`static` fields should be `public`.
-
+- _Always_ use `this` when possible.
+- Always qualify static member access with the class name, not an instance.
 
 ### 7. Miscellaneous
 - Never use editor-specific markings in a source file.
@@ -145,4 +152,16 @@ outer:
 
 - When referring to sections of a building separated by stairs or elevators, use the word "floor".
 	- "Level" and "story" have other meanings that could come up in this project.
+
+
+### 8. Differences from Google
+This is a list of conflicts between this guide and the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html).
+
+- This guide suggests using tabs for indentation; Google suggests spaces.
+	- 
+- Regarding braces, this guide differs from Google only for classes.
+	- Google goes into a bit more detail.
+- This guide suggests single-tab indentation; Google suggests 2-space.
+- Google goes into more details about naming, but does not conflict with this Guide.
+	- Try to follow Google's guidelines for naming.
 
