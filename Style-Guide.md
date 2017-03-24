@@ -30,15 +30,16 @@
 	- Never exceed a line length of __100__ columns.
 
 ### 3. Braces
-Use K&R style. (_This is up for debate._)
-This style dictates the following:
-- For class and method declarations, place both braces on their own line
-- For empty classes or methods, `{}` may appear on the same line as the rest of the declaration.
+- For class declarations, place both braces on their own line
+- For method declarations, the brace follows the declaration, on the same line.
+- For empty classes, `{}` may appear on the same line as the rest of the declaration.
 
 ```java
-public method(args)
+public className
 {
-	body;
+	type methodName(args) {
+		body;
+	}
 }
 ```
 
