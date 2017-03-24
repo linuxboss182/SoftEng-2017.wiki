@@ -94,8 +94,7 @@ BAD:
 }
 ```
 
-- Do not use the assignment operator (`=`) in the condition of an `if` statement or
-the condition or increment of a `for` statement. Only use the assignment operator
+- Do not use the assignment operator (`=`) in the condition of an `if` or `for` statement. Only use the assignment operator
 in the condition of a `while` or `do-while` statement after careful consideration
 (e.g. consider using the other statement).
 - If you use the assignment operator in a loop condition, place it in an additional
@@ -139,5 +138,6 @@ outer:
 ### 7. Miscellaneous
 - Never use editor-specific markings in a source file.
 - Use  _every_ class and public method.
+- Unless using the return value of `++` or `--`, which you probably shouldn't (for readability reasons), always use the prefix form (`++x`, not `x++`).
 
 
