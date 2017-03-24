@@ -137,7 +137,7 @@ outer:
 
 ### 7. Miscellaneous
 - Never use editor-specific markings in a source file.
-- Use  _every_ class and public method.
+- Use javadoc for _every_ class and public method.
 - Unless using the return value of `++` or `--`, which you probably shouldn't (for readability reasons), always use the prefix form (`++x`, not `x++`).
 
 
