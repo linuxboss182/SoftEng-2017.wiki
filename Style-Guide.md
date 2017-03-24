@@ -133,11 +133,15 @@ outer:
 	- See [this article](http://www.oracle.com/technetwork/articles/java/java8-optional-2175753.html) for reasons and how to use `Optional` (use `Optional.flatMap()`).
 - Always use `@override` when it applies. This avoids otherwise uncaught mistakes.
 - If using multiple annotations, put one on each line.
+- No non-`static` fields should be `public`.
 
 
 ### 7. Miscellaneous
 - Never use editor-specific markings in a source file.
-- Use javadoc for _every_ class and public method.
+- Use javadoc on _all_ classes and `public` members.
+	- Javadoc for private members is optional, but recommended.
 - Unless using the return value of `++` or `--`, which you probably shouldn't (for readability reasons), always use the prefix form (`++x`, not `x++`).
 
+- When referring to sections of a building separated by stairs or elevators, use the word "floor".
+	- "Level" and "story" have other meanings that could come up in this project.
 
