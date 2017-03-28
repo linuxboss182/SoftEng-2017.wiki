@@ -162,12 +162,16 @@ outer:
 - When referring to sections of a building separated by stairs or elevators, use the word "floor".
 	- "Level" and "story" have other meanings that could come up in this project.
 
+- Non-Java files should be named descriptively, in PascalCase.
+- Non-standard directories should have a name ending in `.d`.
+	- (Standard directories are `src`, `bin`, and other common directories in software projects.)
+
 
 ### 8. Differences from Google
 This is a list of conflicts between this guide and the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html).
 
 - This guide suggests using tabs for indentation; Google suggests spaces. 
-- Regarding braces, this guide differs from Google only for classes.
+- Regarding braces, this guide differs from Google only for class declarations.
 	- Google goes into a bit more detail.
 - This guide suggests single-tab indentation; Google suggests 2-space.
 - Google goes into more details about naming, but does not conflict with this Guide.
