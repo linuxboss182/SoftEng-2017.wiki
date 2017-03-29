@@ -163,8 +163,6 @@ outer:
 	- "Level" and "story" have other meanings that could come up in this project.
 
 - Non-Java files should be named descriptively, in PascalCase.
-- Non-standard directories should have a name ending in `.d`.
-	- (Standard directories are `src`, `bin`, and other common directories in software projects.)
 
 
 ### 8. Differences from Google
