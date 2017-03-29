@@ -120,7 +120,7 @@ pair of parentheses, and leave a comment that it is intentional.
 	- Only use labels to break out of nested loops, or to break from a loop from within a `switch` block.
 	- Name such labels "outer" or "loop", respectively. If you need more than one, ask someone else if you should refactor.
 	- Before using a label, consider if there is a better option.
-	- Indent labels one level LOWER than the labelled statement.
+	- Never indent labels at all.
 ```java
 outer:
 	while (condition) {
