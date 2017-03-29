@@ -147,6 +147,7 @@ outer:
 	- See [this article](http://www.oracle.com/technetwork/articles/java/java8-optional-2175753.html) for reasons and how to use `Optional` (use `Optional.flatMap()`).
 	- Similarly, consider returning some useful value instead of `void`. When in doubt, return a success value.
 - Always use `@override` when it applies. This avoids otherwise uncaught mistakes.
+- In classes, put fields first, then constructors (ordered by decreasing number of parameters), then overridden methods, then other methods.
 - If using multiple annotations, put one on each line.
 - No non-`static` fields should be `public`.
 - _Always_ use `this` when possible.
