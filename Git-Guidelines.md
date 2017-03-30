@@ -3,6 +3,7 @@
 - Push whenever you stop working
 - Name branches in lowercase, with dashes separating words.
 - Name feature branches "feature-[name]" (This is subject to change.)
+#### Branch names
 
 ### Committing
 - Never use `--force`; in the rare cases force is needed, use `--force-with-lease`.
