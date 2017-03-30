@@ -161,10 +161,8 @@ outer:
 - Use javadoc on _all_ classes and `public` members.
 	- Javadoc for private members is optional, but recommended.
 - Unless using the return value of `++` or `--`, which you probably shouldn't (for readability reasons), always use the prefix form (`++x`, not `x++`).
-
 - When referring to sections of a building separated by stairs or elevators, use the word "floor".
 	- "Level" and "story" have other meanings that could come up in this project.
-
 - Non-Java files should be named descriptively, in PascalCase.
 
 
