@@ -1,9 +1,17 @@
+[This](https://github.com/agis-/git-style-guide) is a good guide.
+
 ### Branches and Pushing
 - Make a branch for each feature
 - Push whenever you stop working
-- Name branches in lowercase, with dashes separating words.
-- Name feature branches "feature-[name]" (This is subject to change.)
 #### Branch names
+- The base of a branch's name should be short and descriptive
+- Use dashes to separate words
+- Prefixes: use these common prefixes for the start of branch names
+	- `base/` for initial implementations
+	- `test/` for test branches (and follow it with another prefix)
+	- `feature/` for adding features to existing code (likely unnecessary until iteration 2)
+- For bug fixes, use `bugfix/isNN/very-short-bug-description`, where NN is the issue number for the bug.
+- [_need some other name for reimplementations_]
 
 ### Committing
 - Never use `--force`; in the rare cases force is needed, use `--force-with-lease`.
