@@ -154,7 +154,7 @@ outer:
 - _Always_ use `this` when possible.
 - Always qualify static member access with the class name, not an instance.
 - Always use getters and setters.
-- When filtering lists, use `Collection.stream().filter()` and a lambda.
+- Remove the "created by [name]" comment inserted by IntelliJ.
 
 ### 7. Miscellaneous
 - Never use editor-specific markings in a source file.
