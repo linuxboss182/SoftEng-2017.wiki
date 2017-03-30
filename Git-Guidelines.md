@@ -1,6 +1,8 @@
 ### Branches and Pushing
 - Make a branch for each feature
 - Push whenever you stop working
+- Name branches in lowercase, with dashes separating words.
+- Name feature branches "feature-[name]" (This is subject to change.)
 
 ### Committing
 - Never use `--force`; in the rare cases force is needed, use `--force-with-lease`.
