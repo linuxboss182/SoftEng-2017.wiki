@@ -7,7 +7,7 @@
 3. Braces
 4. Control Flow Statements
 5. Spaces
-6. Java
+6. **Java** (important!)
 7. Miscellaneous
 8. Differences from Google
 
@@ -143,6 +143,7 @@ outer:
 ### 6. Java
 - In a class declaration, place `extends` and `implements` each on a new line, indented twice.
 - In a method declaration, put `throws` on a new line, indented twice.
+- _Always_ **use `this` when possible**.
 - Do not use `null` to represent an optional value. Use [`Optional<T>`](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html) instead.
 	- See [this article](http://www.oracle.com/technetwork/articles/java/java8-optional-2175753.html) for reasons and how to use `Optional` (use `Optional.flatMap()`).
 	- Similarly, consider returning some useful value instead of `void`. When in doubt, return a success value.
@@ -151,16 +152,16 @@ outer:
 - In overloaded methods, put arguments in the same order.
 - If using multiple annotations, put one on each line.
 - No non-`static` fields should be `public`.
-- _Always_ **use `this` when possible**.
 - Always qualify static member access with the class name, not an instance.
 - Always use getters and setters to access members of other classes.
 - Remove the "created by [name]" comment inserted by IntelliJ.
+
+- Unless using the return value of `++` or `--`, which you probably shouldn't (for readability reasons), always use the prefix form (`++x`, not `x++`).
 
 ### 7. Miscellaneous
 - Never use editor-specific markings in a source file.
 - Use javadoc on _all_ classes and `public` members.
 	- Javadoc for private members is optional, but recommended.
-- Unless using the return value of `++` or `--`, which you probably shouldn't (for readability reasons), always use the prefix form (`++x`, not `x++`).
 - When referring to sections of a building separated by stairs or elevators, use the word "floor".
 	- "Level" and "story" have other meanings that could come up in this project.
 - Non-Java files should be named descriptively, in PascalCase.
