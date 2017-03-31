@@ -164,6 +164,7 @@ outer:
 - When referring to sections of a building separated by stairs or elevators, use the word "floor".
 	- "Level" and "story" have other meanings that could come up in this project.
 - Non-Java files should be named descriptively, in PascalCase.
+- Use block comments for any type of header (these may be single-line).
 
 
 ### 8. Differences from Google
