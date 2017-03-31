@@ -151,9 +151,9 @@ outer:
 - In overloaded methods, put arguments in the same order.
 - If using multiple annotations, put one on each line.
 - No non-`static` fields should be `public`.
-- _Always_ use `this` when possible.
+- _Always_ **use `this` when possible**.
 - Always qualify static member access with the class name, not an instance.
-- Always use getters and setters.
+- Always use getters and setters to access members of other classes.
 - Remove the "created by [name]" comment inserted by IntelliJ.
 
 ### 7. Miscellaneous
