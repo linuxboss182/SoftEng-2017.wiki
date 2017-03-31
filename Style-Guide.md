@@ -12,7 +12,7 @@
 8. Differences from Google
 
 #### Core Principle
-- This guide only aims to fix commonly-disputed cases and cases that eliminate simple errors.
+- This guide aims to fix commonly-disputed cases and cases that eliminate simple errors, and to improve code clarity.
 - Where this guide does not speak, use IntelliJ defaults.
 - Where neither this guide nor IntelliJ defaults apply, use Google's coding guide.
 
