@@ -150,7 +150,7 @@ outer:
 - Always use `@override` when it applies. This avoids otherwise uncaught mistakes.
 - In classes, put fields first, then constructors (ordered by decreasing number of parameters), then overridden methods, then other methods.
 - In overloaded methods, put arguments in the same order.
-- If using multiple annotations, put one on each line.
+- If using multiple annotations, put each on a separate line.
 - No non-`static` fields should be `public`.
 - Always qualify static member access with the class name, not an instance.
 - Always use getters and setters to access members of other classes.
