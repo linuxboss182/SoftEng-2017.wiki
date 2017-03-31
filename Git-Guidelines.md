@@ -1,5 +1,9 @@
 [This](https://github.com/agis-/git-style-guide) is a good guide.
 
+### Commit Messages
+- Limit commit messages (the short ones) at no more than 76 characters.
+- Write commit messages in the imperative (e.g. "add new feature").
+	- "If this commit is accepted, it will ..."
 ### Branches and Pushing
 - Make a branch for each feature
 - Push whenever you stop working
@@ -20,9 +24,3 @@
 	- For example, commit when you make the class skeleton, and again for each function.
 	- If you made multiple changes in one file, you'll have to leave IntelliJ to commit them separately.
 - **Commit often**
-
-
-### Commit Messages
-- Limit commit messages (the short ones) at no more than 76 characters.
-- Write commit messages in the imperative (e.g. "add new feature").
-	- "If this commit is accepted, it will ..."
