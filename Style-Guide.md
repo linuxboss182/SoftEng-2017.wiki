@@ -155,7 +155,6 @@ outer:
 - Always qualify static member access with the class name, not an instance.
 - Always use getters and setters to access members of other classes.
 - Remove the "created by [name]" comment inserted by IntelliJ.
-
 - Unless using the return value of `++` or `--`, which you probably shouldn't (for readability reasons), always use the prefix form (`++x`, not `x++`).
 
 ### 7. Miscellaneous
