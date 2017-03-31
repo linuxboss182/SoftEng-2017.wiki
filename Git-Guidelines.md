@@ -2,8 +2,8 @@
 
 ### Commit Messages
 - Limit commit summaries to no more than 76 characters.
-- Write commit messages in the imperative (e.g. "add new feature").
-	- "If this commit is accepted, it will ..."
+- Write commit messages in the imperative present tense (e.g. "add new feature").
+	- "If this commit is accepted, it will [commit message]"
 ### Branches and Pushing
 - Make a branch for each feature
 - Push whenever you stop working
