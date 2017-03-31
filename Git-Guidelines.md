@@ -1,7 +1,7 @@
 [This](https://github.com/agis-/git-style-guide) is a good guide.
 
 ### Commit Messages
-- Limit commit messages (the short ones) at no more than 76 characters.
+- Limit commit summaries to no more than 76 characters.
 - Write commit messages in the imperative (e.g. "add new feature").
 	- "If this commit is accepted, it will ..."
 ### Branches and Pushing
