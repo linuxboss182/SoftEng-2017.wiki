@@ -14,6 +14,7 @@
 	- `base/` for initial implementations
 	- `test/` for test branches (and follow it with another prefix)
 	- `feature/` for adding features to existing code (likely unnecessary until iteration 2)
+	- `patch/` for minor changes
 - For bug fixes, use `bugfix/isNN/very-short-bug-description`, where NN is the issue number for the bug.
 - [_need some other name for reimplementations_]
 
