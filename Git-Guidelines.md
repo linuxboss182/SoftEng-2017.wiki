@@ -27,7 +27,6 @@
 - The base of a branch's name should be short and descriptive
 - Use dashes to separate words
 - Prefixes: use these common prefixes for the start of branch names
-	- `base/` for initial implementations
 	- `dev/` for ongoing development
 	- `test/` for test branches (and follow it with another prefix)
 	- `feature/` for adding features to existing code (likely unnecessary until iteration 2)
