@@ -156,6 +156,7 @@ outer:
 - Always use getters and setters to access members of other classes.
 - Remove the "created by [name]" comment inserted by IntelliJ.
 - Unless using the return value of `++` or `--`, which you probably shouldn't (for readability reasons), always use the prefix form (`++x`, not `x++`).
+- Avoid using arrays; use `List<T>`s instead.
 
 ### 7. Miscellaneous
 - Never use editor-specific markings in a source file.
