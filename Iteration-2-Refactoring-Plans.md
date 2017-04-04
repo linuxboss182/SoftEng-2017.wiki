@@ -1,1 +1,1 @@
-All instances of `ArrayList` as the return type of a public function (and most private functions) should return `List` instead. The same goes for anything  athat can be abstracted to a more generic interface.
+All instances of `ArrayList` as the return type of a public function (and most private functions) should return `List` instead. The same goes for anything that can be abstracted to a more generic interface.
