@@ -4,3 +4,4 @@ Refactor `StoredProcedures` so not all of the methods begin with "`proc`".
 
 General refactor for cleaner design.
 
+Make Rooms contain rather than inherit from Nodes.
