@@ -18,7 +18,8 @@ Refactor `StoredProcedures` so not all of the methods begin with "`proc`".
 - After this iteration, the other major refactors listed here should not require significant changes elsewhere in the code.
 
 Make Rooms contain rather than inherit from Nodes.
-- (minor) Remove the `instanceof` tests in the UI Controllers. This will be easier after the previous item.
+- Remove the `instanceof` tests in the UI Controllers. This will be easier after the previous item.
+	- This might be done best by adding a `Drawable` interface.
 
 ## Major Additions
 
