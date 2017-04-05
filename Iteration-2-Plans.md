@@ -28,4 +28,4 @@ Add a tag system for rooms, to make icons easier to add, and to allow a "closest
 
 ## Non-code Changes
 
-I'll fix up the style inspections to be less annoying in certain cases.
+I'll fix up the style inspections to be less annoying in certain cases (clarifying parentheses and missing "this").
