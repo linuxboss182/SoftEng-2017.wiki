@@ -3,10 +3,14 @@ These are Jacob's notes about what we might want to do for iteration 2.
 ---
 
 Fix type abstractions on variables; if something can be typed more generically than it is, change it.
-All instances of `ArrayList` as the return type of a public function (and most private functions) should return `List` instead. The same goes for anything that can be abstracted to a more generic interface.
+	- In particular, all instances of `ArrayList` as the type of a variable or public function (and most private functions) should be `List`s instead.
+
+Remove any arrays (`[]`) that remain in our core code. Arrays are fine in test cases.
 
 Refactor `StoredProcedures` so not all of the methods begin with "`proc`".
 
-General refactor for cleaner design.
+**General refactor for cleaner design.** (This is part of what is expected.)
 
 Make Rooms contain rather than inherit from Nodes.
+
+Remove the `instanceof` tests in the UI Controllers. This will be easier after the previous item.
