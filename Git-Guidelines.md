@@ -9,6 +9,8 @@
 	- If it doesn't work, and it worked before, push to a new branch (`failing/[branchname]/[what-is-broken]`).
 	- If you aren't done, push to `[branchname]/yourname`.
 - Commits should be in the present imperative. ("Add feature", not "Added feature" or "Adds feature")
+- A commit message summary (the first line) should be no longer than 76 characters.
+	- There should be a blank line between the summary and details, if there are any.
 
 
 ### Commit Messages
