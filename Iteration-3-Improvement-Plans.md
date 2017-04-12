@@ -2,6 +2,7 @@
 
 - Make the map bigger.
 - Make the room list a table showing floor numbers, or a list of common locations.
+- Hide the current destination when setting a starting location (#131)
 - Add icons to rooms, both in the UI and the database.
 - Make `Room`s' shapes be javafx Nodes with Labels, instead of StackPanes.
 - Stop magic-coding the kiosk.
