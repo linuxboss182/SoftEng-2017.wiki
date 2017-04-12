@@ -1,4 +1,4 @@
-###Jacob's ideas and notes
+### Jacob's ideas and notes
 
 - Make the map bigger.
 - Make the room list a table showing floor numbers, or a list of common locations.
