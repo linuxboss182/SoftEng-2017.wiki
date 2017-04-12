@@ -1,0 +1,11 @@
+- Make the map bigger.
+- Make the room list a table showing floor numbers, or a list of common locations.
+- Add icons to rooms, both in the UI and the database.
+- Make `Room`s' shapes be javafx Nodes with Labels, instead of StackPanes.
+- Stop magic-coding the kiosk.
+- Stop magic-coding elevators (I don't actually have a problem with this, but it seems like a good idea.)
+- Add the ability to have nodeless rooms.
+- Read professionals from a file.
+- Make the directory a proper singleton.
+
+- Examine all TODOs.
