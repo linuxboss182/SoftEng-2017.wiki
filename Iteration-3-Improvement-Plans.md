@@ -5,6 +5,7 @@ Jacob's ideas and notes
 - Make the room list a table showing floor numbers, or a list of common locations.
 - Hide the current destination when setting a starting location (#131)
 - Read professionals from a file. (#85, mostly)
+- Add a "help" popup. (It could just be an annotated image of the app, or, to make it a proper feature, it could be a walkthrough.)
 
 ### Internals/Refactoring
 - Remove unused/unwanted classes.
