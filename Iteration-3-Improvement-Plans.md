@@ -2,6 +2,7 @@ Jacob's ideas and notes
 
 ### UI/Application
 - Make the map bigger.
+- Make the "Change Starting Location" button wide enough for the text it contains.
 - Make the room list a table showing floor numbers, or a list of common locations.
 - Hide the current destination when setting a starting location (#131)
 - Read professionals from a file. (#85, mostly)
@@ -15,6 +16,8 @@ Jacob's ideas and notes
 - Make the directory a proper singleton.
 
 ### Miscellaneous
+- Don't show icons for intermediate floors (I've got this)
+- Force the algorithm to go straight by elevator first.
 - Add icons to rooms, both in the UI and the database. (#132)
 - Add departments to rooms, and display directory as dropdowns/popups from departments. (probably a bit much)
 - Add the ability to have nodeless rooms.
