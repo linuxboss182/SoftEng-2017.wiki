@@ -8,7 +8,7 @@
 - Stop magic-coding the kiosk.
 - Stop magic-coding elevators (I don't actually have a problem with this, but it seems like a good idea.)
 - Add the ability to have nodeless rooms.
-- Read professionals from a file.
+- Read professionals from a file. (#85, mostly)
 - Make the directory a proper singleton.
 
 - Examine all TODOs.
