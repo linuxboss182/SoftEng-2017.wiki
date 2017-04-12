@@ -22,3 +22,6 @@ Jacob's ideas and notes
 - Add departments to rooms, and display directory as dropdowns/popups from departments. (probably a bit much)
 - Add the ability to have nodeless rooms.
 - Examine all TODOs.
+
+### New Features
+- ???
