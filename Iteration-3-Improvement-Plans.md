@@ -14,5 +14,6 @@ Jacob's ideas and notes
 
 ### Miscellaneous
 - Add icons to rooms, both in the UI and the database. (#132)
+- Add departments to rooms, and display directory as dropdowns/popups from departments. (probably a bit much)
 - Add the ability to have nodeless rooms.
 - Examine all TODOs.
