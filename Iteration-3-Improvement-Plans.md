@@ -7,6 +7,7 @@ Jacob's ideas and notes
 - Read professionals from a file. (#85, mostly)
 
 ### Internals/Refactoring
+- Remove unused/unwanted classes.
 - Make `Room`s' shapes be javafx Nodes with Labels, instead of StackPanes.
 - Stop magic-coding the kiosk.
 - Stop magic-coding elevators (I don't actually have a problem with this, but it seems like a good idea.)
