@@ -1,3 +1,5 @@
+###Jacob's ideas and notes
+
 - Make the map bigger.
 - Make the room list a table showing floor numbers, or a list of common locations.
 - Add icons to rooms, both in the UI and the database.
