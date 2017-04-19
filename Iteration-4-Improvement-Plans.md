@@ -2,6 +2,11 @@ Jacob's ideas and notes
 
 (Currently not including any new features.)
 
+### Shortlist
+These are changes we should be able to do _right now_.
+- Make DatabaseWrapper a singleton again (not by merging `dev/db-singleton`)
+- Move Floor classes to `entities`.
+
 ### Planning
 - **Carefully** consider the weights of various tasks, and the order they must be done in
 - Decide beforehand _every_ major change that will be made
