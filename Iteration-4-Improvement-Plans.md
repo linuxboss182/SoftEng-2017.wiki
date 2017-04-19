@@ -22,3 +22,10 @@ Jacob's ideas and notes
 
 ### Miscellaneous
 - Examine all TODOs.
+
+## Major Goals
+
+(As given by Professor Wong)
+
+- Visitor vs Professional interface
+- Move obvious map-to-map navigation (I think we already have this down)
