@@ -1,5 +1,7 @@
 Jacob's ideas and notes
 
+(Currently not including any new features.)
+
 ### Planning
 - **Carefully** consider the weights of various tasks, and the order they must be done in
 - Decide beforehand _every_ major change that will be made
@@ -16,8 +18,4 @@ Jacob's ideas and notes
 - Re-fix icons to go mostly through the Icons class, which probably should be accessed via the `Directory` or `Room`
 
 ### Miscellaneous
-- Add the ability to have nodeless rooms.
 - Examine all TODOs.
-
-### New Features
-- ???
