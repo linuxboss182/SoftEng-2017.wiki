@@ -7,10 +7,11 @@ Jacob's ideas and notes
 - Decide beforehand _every_ major change that will be made
 - Eliminate half-button problem
 
-### UI/Application
+### UI/Application/Fixes
 - **Actually add all professionals and rooms**
 - Make buttons wider so the text doesn't get truncated
 - Fix text directions (this can be started before refactoring)
+- Draw paths by "path portion", not by "all nodes in path on floor".
 
 ### Internals/Refactoring
 - Remove excessive controller state (makes extending the application _much_ easier)
