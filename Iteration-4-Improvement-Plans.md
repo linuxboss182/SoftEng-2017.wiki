@@ -11,6 +11,7 @@ Jacob's ideas and notes
 - **Actually add all professionals and rooms**
 - Make buttons wider so the text doesn't get truncated
 - Fix text directions (this can be started before refactoring)
+- Put text directions in a scrollable box
 - Draw paths by "path portion", not by "all nodes in path on floor"
 
 ### Internals/Refactoring
