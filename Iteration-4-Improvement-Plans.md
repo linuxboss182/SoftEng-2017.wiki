@@ -1,0 +1,23 @@
+Jacob's ideas and notes
+
+### Planning
+- **Carefully** consider the weights of various tasks, and the order they must be done in
+- Decide beforehand _every_ major change that will be made
+
+### UI/Application
+- **Actually add all professionals and rooms**
+- Make buttons wider so the text doesn't get truncated
+- Fix text directions (this can be started before refactoring)
+
+### Internals/Refactoring
+- Remove excessive controller state (makes extending the application _much_ easier)
+- Move Floors to entities/`Directory` (certainly move to entities; adding to directory is lower-priority, but very good)
+- Move code to `MapDisplayController` (very useful for making code extensible)
+- Re-fix icons to go mostly through the Icons class, which probably should be accessed via the `Directory` or `Room`
+
+### Miscellaneous
+- Add the ability to have nodeless rooms.
+- Examine all TODOs.
+
+### New Features
+- ???
