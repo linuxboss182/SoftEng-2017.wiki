@@ -5,6 +5,7 @@ Jacob's ideas and notes
 ### Planning
 - **Carefully** consider the weights of various tasks, and the order they must be done in
 - Decide beforehand _every_ major change that will be made
+- Eliminate half-button problem
 
 ### UI/Application
 - **Actually add all professionals and rooms**
