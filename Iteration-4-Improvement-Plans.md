@@ -11,7 +11,7 @@ Jacob's ideas and notes
 - **Actually add all professionals and rooms**
 - Make buttons wider so the text doesn't get truncated
 - Fix text directions (this can be started before refactoring)
-- Draw paths by "path portion", not by "all nodes in path on floor".
+- Draw paths by "path portion", not by "all nodes in path on floor"
 
 ### Internals/Refactoring
 - Remove excessive controller state (makes extending the application _much_ easier)
