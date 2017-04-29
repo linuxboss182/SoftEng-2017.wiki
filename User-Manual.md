@@ -1,0 +1,1 @@
+[Link to User Manual on Google Drive](https://drive.google.com/file/d/0B6DMi-d6N0Y6QXo1bC1lTVFpSGs/view?usp=sharing)
